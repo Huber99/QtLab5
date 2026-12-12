@@ -2,9 +2,9 @@
 
 **Дисциплина:** Основы кроссплатформенного программирования  
 **Тема:** Архитектура Model-View-Delegate, QStringListModel, QListView, QStyledItemDelegate  
-**Вариант:** Сквозной проект — Трекер задач (менеджер списка покупок)
+**Вариант:** Сквозной проект — Музыкальная коллекция (менеджер списка покупок)
 
-**Выполнил:** Красненькин Р. А.  
+**Выполнил:** Башкатов С. С.  
 **Группа:** ПИЖ-б-о-24-1  
 **Направление:** 09.03.04 «Программная инженерия»
 
@@ -176,7 +176,7 @@
 
 В ходе лабораторной работы освоена архитектура Model-View-Delegate. Данные хранятся в QStringListModel, отображение — в QListView, привязанном через setModel(). CRUD-операции выполняются через модель (insertRow + setData, removeRow, setStringList), view обновляется автоматически по сигналам. Реализован кастомный делегат PurchaseDelegate: двойной клик открывает QLineEdit поверх ячейки (createEditor + updateEditorGeometry), текст переносится из модели в редактор (setEditorData) и обратно (setModelData). В paint() базовый рендер дополнен декоративным оверлеем (точка-маркер + рамка), все мутации painter закрыты save()/restore(). Продемонстрирована граница применимости Q_OBJECT: делегат — без макроса (только виртуальные методы), MainWindow — с макросом (слоты CRUD). Логи [DELEGATE], [EDITOR], [PAINT], [CRUD], [STATUS] подтверждают работу механизма.
 
-**Ссылка на Git-репозиторий:** https://github.com/Justake206/lab5-shopping-list
+**Ссылка на Git-репозиторий:** https://github.com/Huber99/QtLab5
 
 ---
 
@@ -224,7 +224,7 @@
 
 ## Ссылка на репозиторий
 
-**GitHub:** https://github.com/Justake206/lab5-shopping-list
+**GitHub:** https://github.com/Huber99/QtLab5
 
 ---
 
